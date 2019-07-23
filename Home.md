@@ -3,7 +3,7 @@ A small game about a naked crab trying to get his shell back.
 
 
 ## Index
-* Tutorial
+* [Tutorial](https://github.com/SexualStove/Crabs-Game/wiki/Tutorial)
 * Level 1
 * Level 2
 * Level 3
