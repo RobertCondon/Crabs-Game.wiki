@@ -2,6 +2,7 @@
 This is the starting room for the character to learn skills in a safe enviroment.
 Story wise this is Hermy's house, filled with his many Knickknacks. Outside
 tutor and friend Garry starts yelling out calling for Hermy to wake up.
+![](https://github.com/SexualStove/Crabs-Game/blob/master/WikiPage/House.PNG)
 
 ## Events
 A black screen fades in with a Garry's speech slowly playing across. Calling him to wake up.
