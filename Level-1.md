@@ -1,3 +1,4 @@
+# The Reef
 This is the first level where players are tested on there skills of wand usage. Although there is no real penelty at the start of the level and even further on you will not die for missing a jump or anything. Story wise this is where Garry gives his intro and you see him for the first time. He tells you to follow the pearls. After doing this you find him at the top of a small hill. He basicly tells you to go through the next 3 chunks and what to expect within them.
 
 ## Geography
