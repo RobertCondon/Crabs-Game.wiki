@@ -1,4 +1,3 @@
-# Tutorial
 This is the starting room for the character to learn skills in a safe enviroment.
 Story wise this is Hermy's house, filled with his many Knickknacks. Outside
 tutor and friend Garry starts yelling out calling for Hermy to wake up.
